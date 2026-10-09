@@ -2862,6 +2862,7 @@ dependencies = [
  "bytes",
  "chrono",
  "chrono-tz",
+ "core-foundation 0.10.1",
  "dirs",
  "filetime",
  "fs2",
